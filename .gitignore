@@ -1,0 +1,25 @@
+# Environment variables and secrets
+.env
+backend/.env
+
+# Python bytecode and virtual environments
+__pycache__/
+*.py[cod]
+*$py.class
+venv/
+env/
+(guardpay)/
+
+# Next.js build outputs
+.next/
+out/
+dist/
+
+# Dependencies
+node_modules/
+.pnp
+.pnp.js
+
+# OS-specific files
+.DS_Store
+Thumbs.db
