@@ -1,0 +1,10 @@
+# Test/CI dependencies for the GuardPay AI adversarial suite.
+# The suite mocks Groq and PayPal, so these are all that is needed to run it
+# deterministically and for free:  pytest tests/test_firewall.py -v
+#
+# NOTE: httpx is pinned <0.28 because httpx 0.28 removed the `app=` /
+# `proxies` kwargs that fastapi 0.110 / starlette TestClient and groq 0.4.2
+# still rely on. With httpx>=0.28 neither the backend nor the test client
+# can even initialize.
+pytest==9.1.1
+httpx==0.27.2
